@@ -29,4 +29,4 @@ Este proyecto forma parte del portafolio técnico del Director de **STAR OF CAIN
 
 1. Clona este repositorio:
    ```bash
-   git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
+   git clone https://github.com/trejoperezgabriel8-dot/animation-canvas-2d
